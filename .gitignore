@@ -1,0 +1,28 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Dossiers de données lourds
+data/
+models/*.keras
+models/*.h5
+models/*.pb
+models/checkpoints/
+
+# Fichiers de cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Fichiers Streamlit / logs
+.streamlit/
+logs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
